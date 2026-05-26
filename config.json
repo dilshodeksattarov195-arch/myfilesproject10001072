@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cacheeave",
+        "uuid": 5947456,
+        "checksum": "11uwe"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
